@@ -12,9 +12,8 @@ h1{
 	font-family:Verdana;
 	text-align:center;
 }
-.center-img {
+img {
   display: block;
-  margin-left: auto;
-  margin-right: auto; /* Shorthand: margin: 0 auto; */
-  max-width: 100%;    /* Keeps the image responsive on mobile screens */
+  margin: auto;
+  width: 50%;
 }
